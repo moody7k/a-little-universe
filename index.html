@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8edf1">
+<title>A Little Universe — for Alia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="A Little Universe home"><span class="brand-star">✦</span> a little universe</a>
+  <button class="music-btn" id="musicBtn" aria-label="Toggle music">♫ <span>sound off</span></button>
+</header>
+<main>
+<section class="hero section active" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">A small place in the universe, made for you</p>
+    <h1>A Little<br><em>Universe</em></h1>
+    <p class="hero-sub">A story written in little moments, saved here just for you.</p>
+    <div class="hero-date"><span class="tiny-star">✧</span> Our next chapter begins <b>11 January 2027</b></div>
+    <button class="primary" data-next="story">Step inside <span>↗</span></button>
+  </div>
+  <div class="hero-photo-wrap">
+    <div class="photo-tape"></div>
+    <img class="hero-photo" src="assets/photo-together-clean.jpg" alt="A photo of us together">
+    <span class="photo-note">you + me, somewhere in the world ♡</span>
+    <span class="floating-heart">♡</span>
+  </div>
+  <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span>✧</span><span>MADE WITH LOVE</span></div>
+</section>
+
+<nav class="chapter-nav" aria-label="Site sections">
+  <button class="nav-item current" data-section="home"><span>01</span> Home</button>
+  <button class="nav-item locked" data-section="story"><span>02</span> Our story <i>⌑</i></button>
+  <button class="nav-item locked" data-section="memories"><span>03</span> Memories <i>⌑</i></button>
+  <button class="nav-item locked" data-section="dreams"><span>04</span> Our dreams <i>⌑</i></button>
+  <button class="nav-item locked" data-section="secrets"><span>05</span> Little secrets <i>⌑</i></button>
+  <button class="nav-item cake-nav locked" data-section="birthday"><span>06</span> Birthday cake <i>✧</i></button>
+</nav>
+
+<section class="section content-section" id="story">
+  <div class="section-heading"><p class="eyebrow">Every story has a beginning</p><h2>Our <em>Story</em></h2><p>And somehow, ours became my favourite one.</p></div>
+  <div class="story-layout">
+    <div class="story-image tilt-left"><img src="assets/photo-first-selfie.jpg" alt="A memory together"><span>the early days</span></div>
+    <div class="story-text">
+      <div class="timeline-entry"><span class="timeline-date">05 SEPTEMBER 2025</span><h3>The first hello</h3><p>We started talking. My first impression? You were beautiful, and I was already a little interested. I didn't know then how often you would cross my mind.</p></div>
+      <div class="timeline-entry"><span class="timeline-date">THE DAYS AFTER</span><h3>Somehow, more and more</h3><p>Pickleball brought us into the same place on Sundays, Tuesdays and Thursdays. Every time I saw you, I found myself thinking about you a little more. And, without knowing it at first, we were both feeling something.</p></div>
+      <div class="timeline-entry"><span class="timeline-date">A TURNING POINT</span><h3>Not the easiest chapter</h3><p>Things got complicated. There were misunderstandings, arguments and moments when it felt easier to walk away. But even when we weren't talking, what I felt didn't simply disappear.</p></div>
+      <div class="timeline-entry"><span class="timeline-date">THE DECISION I'M GLAD I MADE</span><h3>Choosing to try again</h3><p>After one of our hardest arguments, we thought that was the end. I couldn't leave things there, so I reached out again. It became one of the best decisions I've made. We talked, understood each other better, and slowly found our way back to something good.</p></div>
+      <div class="timeline-entry final-entry"><span class="timeline-date">11 JANUARY 2027</span><h3>Our next chapter</h3><p>Not a perfect story, but a real one. And I hope we keep writing it with patience, laughter, honesty and a lot of little moments.</p></div>
+    </div>
+  </div>
+  <button class="primary finish-section" data-complete="story">Keep our story <span>♡</span></button>
+</section>
+
+<section class="section content-section" id="memories">
+  <div class="section-heading"><p class="eyebrow">Little moments, forever kept</p><h2>Our <em>Memories</em></h2><p>Some days become memories before we even notice.</p></div>
+  <div class="memory-feature">
+    <img src="assets/photo-mirror.jpg" alt="Our first outing photo on the phone screen">
+    <div><span class="timeline-date">27 NOVEMBER</span><h3>Our first outing</h3><p>The first of many memories I hope we'll make. A little moment that deserves its own place here.</p><span class="handwritten">one to remember ♡</span></div>
+  </div>
+  <div class="memory-grid">
+    <figure><img src="assets/photo-green-sweater.jpg" alt="A cozy photo together"><figcaption>one of those lovely days</figcaption></figure>
+    <figure><img src="assets/photo-together-wall.jpg" alt="A photo together"><figcaption>just us being us</figcaption></figure>
+    <figure><img src="assets/photo-first-outing.jpg" alt="A photo together at a cafe"><figcaption>a little snapshot</figcaption></figure>
+  </div>
+  <button class="primary finish-section" data-complete="memories">Keep these memories <span>♡</span></button>
+</section>
+
+<section class="section content-section" id="dreams">
+  <div class="section-heading"><p class="eyebrow">A thousand little tomorrows</p><h2>Our <em>Dreams</em></h2><p>Things to look forward to, one by one.</p></div>
+  <div class="dream-intro"><img src="assets/photo-together-wall.jpg" alt="Us"><p>We don't need to have everything figured out. Let's just keep making plans, cheering each other on, and finding reasons to smile along the way.</p></div>
+  <div class="dream-list">
+    <label><input type="checkbox"> Make more memories together</label>
+    <label><input type="checkbox"> Take a photo in a place we've never been</label>
+    <label><input type="checkbox"> Celebrate each other's wins</label>
+    <label><input type="checkbox"> Have a day with no plans at all</label>
+    <label><input type="checkbox"> Keep learning how to understand each other</label>
+    <label><input type="checkbox"> Build a little collection of favourite places</label>
+    <label><input type="checkbox"> Look back one day and be proud of how far we've come</label>
+  </div>
+  <p class="dream-foot">The list can grow. Just like the story.</p>
+  <button class="primary finish-section" data-complete="dreams">Dream on <span>✧</span></button>
+</section>
+
+<section class="section content-section" id="secrets">
+  <div class="section-heading"><p class="eyebrow">Psst… this part is just for you</p><h2>Little <em>Secrets</em></h2><p>A few tiny questions, a few big smiles.</p></div>
+  <div class="quiz-card">
+    <div class="quiz-top"><span>THE LITTLE QUIZ</span><span id="quizCount">01 / 07</span></div>
+    <div class="quiz-progress"><span id="quizProgress"></span></div>
+    <p class="eyebrow">Let's see what you remember</p>
+    <h3 id="quizQuestion">Who fell first?</h3>
+    <div class="quiz-options" id="quizOptions"></div>
+    <p class="quiz-feedback" id="quizFeedback" aria-live="polite">Pick the answer that feels right ♡</p>
+    <button class="text-btn" id="nextQuestion" disabled>Next little secret →</button>
+  </div>
+  <div class="secret-note"><span>♡</span><p>One thing isn't a secret at all: I'm really glad our paths crossed.</p></div>
+  <button class="primary finish-section" data-complete="secrets">That's all, for now <span>♡</span></button>
+</section>
+
+<section class="section birthday-section" id="birthday">
+  <div class="birthday-lock" id="birthdayLock">
+    <span class="lock-sparkle">✧</span><p class="eyebrow">A surprise is waiting</p><h2>Not quite<br><em>your moment</em></h2>
+    <p>The last little surprise opens on 26 January. Until then, let the countdown do its thing.</p>
+    <div class="countdown compact" id="lockedCountdown"></div>
+    <span class="tiny-note">Come back on your birthday ♡</span>
+  </div>
+  <div class="birthday-content hidden" id="birthdayContent">
+    <div class="birthday-reveal"><p class="eyebrow">A little universe is celebrating you</p><h2>Happy Birthday,<br><em>Alia!</em></h2><p class="birthday-sub">The universe has been waiting for this moment.</p><div class="countdown" id="birthdayCountdown"></div></div>
+    <div class="cake-area">
+      <div class="cake-glow"></div>
+      <div class="cake" id="cake" role="button" tabindex="0" aria-label="Eat a piece of birthday cake">
+        <div class="candles"><i></i><i></i><i></i></div><div class="cake-top"></div><div class="cake-middle"></div><div class="cake-bottom"></div><div class="cake-plate"></div>
+        <span class="cake-slice slice-one"></span><span class="cake-slice slice-two"></span><span class="cake-slice slice-three"></span>
+      </div>
+      <p class="cake-instruction" id="cakeInstruction">Tap the cake for a little piece of happiness.</p>
+      <div class="cake-progress"><span id="cakeProgress"></span></div>
+      <p class="cake-count" id="cakeCount">0 / 3 pieces enjoyed</p>
+    </div>
+    <div class="birthday-letter hidden" id="birthdayLetter">
+      <span class="letter-flower">✿</span><p class="eyebrow">A letter, just for you</p><h3>To my favourite person,</h3>
+      <p>Happy birthday, Alia.</p>
+      <p>I hope this year brings you the kind of happiness that stays, the kind of days you wish would last a little longer, and so many reasons to be proud of yourself.</p>
+      <p>When I think about us, I don't only think about the big moments. I think about the small things: the first conversations, seeing you at pickleball, the laughs, the photos, and all the times we found our way back to understanding each other.</p>
+      <p>I'm grateful I sent that message. I'm grateful we gave this story another chance. You became someone whose presence can turn an ordinary day into a good memory, and I never want to take that for granted.</p>
+      <p>I can't promise that every day will be perfect. I can promise to keep choosing kindness, honesty, patience, and the little efforts that make something meaningful. I hope we get to collect countless more memories, celebrate each other's dreams, and look back at this beginning with a smile.</p>
+      <p>Keep being you. Keep dreaming big. I hope you always remember how much you matter.</p>
+      <p class="letter-sign">With all my heart,<br><em>Me ♡</em></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer><span>made of memories & little stars</span><b>✧</b><span>11.01.2027 — and beyond</span></footer>
+<div class="toast" id="toast" role="status"></div>
+<canvas id="celebration" aria-hidden="true"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
